@@ -1,4 +1,4 @@
-# 🔍 Inspecto
+# 🔍 ChemInspector
 
 <p align="center">
   <strong>A molecular validation tool to ensure chemical structures satisfy chemical rules</strong>
@@ -19,9 +19,9 @@
 
 ## 🧪 Definition
 
-Inspecto is a molecular checker that validates chemical structures to ensure they satisfy chemical rules.
+ChemInspector is a molecular checker that validates chemical structures to ensure they satisfy chemical rules.
 
-![Scheme, describing how inspecto is working](./public/description.png)
+![Scheme, describing how ChemInspector is working](./public/description.png)
 
 ## 🚀 Installation
 
@@ -32,7 +32,7 @@ Since this package is not published to npm, you can install it directly from Git
 #### Using npm
 
 ```bash
-npm install git+https://github.com/epam/inspecto.git
+npm install git+https://github.com/epam/cheminspector.git
 ```
 
 ### Development Setup
@@ -88,17 +88,17 @@ pnpm run update-ketcher
 
 ## 📘 API
 
-See the corresponding Knowledge Base page for detailed [API documentation](https://github.com/epam/inspecto/wiki/API).
+See the corresponding Knowledge Base page for detailed [API documentation](https://github.com/epam/cheminspector/wiki/API).
 
 ## 💻 Development
 
 For instructions on how to add new validation rules, see the [Creating a New Rule](./creating-new-rule.md) guide.
 
-For instructions on how to apply rules, see the [Apply rules](https://github.com/epam/inspecto/wiki/How-to:-Apply-rules) guide.
+For instructions on how to apply rules, see the [Apply rules](https://github.com/epam/cheminspector/wiki/How-to:-Apply-rules) guide.
 
-List of available Rule Descriptions may be found [here](https://github.com/epam/inspecto/wiki/Rules).
+List of available Rule Descriptions may be found [here](https://github.com/epam/cheminspector/wiki/Rules).
 
-Data model described on this [page](https://github.com/epam/inspecto/wiki/Data-Model).
+Data model described on this [page](https://github.com/epam/cheminspector/wiki/Data-Model).
 
 ### Technology Stack
 
@@ -117,11 +117,11 @@ Data model described on this [page](https://github.com/epam/inspecto/wiki/Data-M
 
 ### Package Structure
 
-Inspecto is organized into three main modules:
+ChemInspector is organized into three main modules:
 
 #### 🧩 Main Modules
 
-- **inspecto** - Source code for Inspecto API
+- **inspecto** - Source code for ChemInspector API
 - **rules** - Source code for RulesManager and rules
 - **utils** - Set of useful functions to support calculations
 
